@@ -36,38 +36,12 @@
             toggleMobileMenu();
         });
 
-        $('.navbar li').on('click', ()=>{
-            toggleMobileMenu();
-        });
-
-        let goMobile = 1200;//set resolution when header goes mobile view
-
         /* dropdowns in mobile menu START */
 
-        if ($(window).width() < goMobile) {
-            $('.dropdown').on('click', (e)=>{
-                let aim = $(e.target);
+        if ($(window).width() < 1200) {
 
-                if(aim.hasClass("menu__back")){
-                    aim.parent().removeClass('_js-open');
-                    aim.parent().parent().removeClass('_js-open');
-                }else{
-                    aim.addClass('_js-open');
-                    aim.find('.d-menu').addClass('_js-open');
-                }
-            });
-
-            $('.d-menu__dropdown').on('click', (e)=>{
-
-                let aim = $(e.target);
-                if(aim.hasClass("menu__back")){
-                    aim.parent().removeClass('_js-open');
-                    aim.parent().parent().removeClass('_js-open');
-                }else{
-                    aim.addClass('_js-open');
-                    aim.find('.d-menu__submenu').addClass('_js-open');
-                }
-
+            $('.navbar li').on('click', ()=>{
+                toggleMobileMenu();
             });
         }
         /* dropdowns in mobile menu END */
