@@ -1005,6 +1005,12 @@ button:hover .icon-hover {
   opacity: 0.8;
 }
 
+.news img {
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
 .img-text {
   background: var(--section-bg, #fff);
 }
@@ -1087,6 +1093,33 @@ button:hover .icon-hover {
 
 .cards .card-item_action {
   padding: 20px;
+}
+
+.album {
+  background: var(--section-bg, #fff);
+}
+
+.album-content {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+
+.album-img {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 4/3;
+  -o-object-fit: cover;
+     object-fit: cover;
+  display: block;
+  -webkit-transition: -webkit-transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+  transition: -webkit-transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+  transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+  transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1), -webkit-transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.album .hero-card {
+  grid-column: span 3;
 }
 
 .sticky-icons {
@@ -1282,6 +1315,19 @@ button:hover .icon-hover {
 
   .cards .card-item_content {
     padding: 0 20px;
+  }
+
+  .album-content {
+    grid-auto-rows: 300px;
+  }
+
+  .album-img {
+    aspect-ratio: auto;
+  }
+
+  .album .hero-card {
+    grid-column: span 2;
+    grid-row: span 2;
   }
 }
 

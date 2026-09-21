@@ -54,6 +54,11 @@
 
 // --- GALLERY FIRST ITEM ON MOBILE END ---
 
+        lightbox.option({
+            'resizeDuration': 300,
+            'wrapAround': true
+        })
+
 // --- VIDEO PLAY ON HOVER START ---
         const videos = document.querySelectorAll('video');
 
