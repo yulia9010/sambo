@@ -1011,6 +1011,10 @@ button:hover .icon-hover {
      object-fit: cover;
 }
 
+.news-block._height-limited img {
+  max-height: 500px;
+}
+
 .img-text {
   background: var(--section-bg, #fff);
 }
